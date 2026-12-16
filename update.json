@@ -1,13 +1,13 @@
 {
-  "versionCode": 68,
-  "versionName": "8.3",
-  "apk": "shift-alarm-8.3.apk",
-  "sha256": "32ce850b86e869207d7ad149cdde5a2dfb3fd8dbb7ba734082204cacc6b38c37",
-  "note": "8.3：内置 GitHub 镜像更新源（gh-proxy / ghfast / jsDelivr / GitHub 原始地址自动回退），无需手动填更新地址。",
+  "versionCode": 69,
+  "versionName": "8.4",
+  "apk": "shift-alarm-8.4.apk",
+  "sha256": "3b764d23e235defbb1ae1e7d7b2d3c6d72c09be2e9c6b61b6c4d17f9fd0a6bc6",
+  "note": "8.4：去掉设置里的「更新地址」，默认 GitHub 源 + 镜像自动回退，打开即用。",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-8.3.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.3.apk",
-    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.3.apk",
-    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.3.apk"
+    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-8.4.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.4.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.4.apk",
+    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.4.apk"
   ]
 }
