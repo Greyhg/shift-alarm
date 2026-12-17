@@ -1,13 +1,13 @@
 {
-  "versionCode": 71,
-  "versionName": "8.6",
-  "apk": "shift-alarm-8.6.apk",
-  "sha256": "0985cdba846ecb818a08a60c7a19b1b28ce7841606eb53d588a82f83a47d246e",
-  "note": "8.6：排班日历改为带班次名的月历（无农历，今天高亮，可回到今天）；响铃背景支持 MP4 视频（静音循环铺满），不引库、APK 体积不变。",
+  "versionCode": 72,
+  "versionName": "8.7",
+  "apk": "shift-alarm-8.7.apk",
+  "sha256": "9c26477b689c0e375f5cc54787d372e0b20e1abec9c7a660973d68f1b7a58ddd",
+  "note": "8.7：修复排班日历班次名字看不清（浅色班次底+加深字色）；今天保持实心高亮；日历高度按 5/6 行自适应去掉空白。",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-8.6.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.6.apk",
-    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.6.apk",
-    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.6.apk"
+    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-8.7.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.7.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.7.apk",
+    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.7.apk"
   ]
 }
