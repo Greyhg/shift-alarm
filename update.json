@@ -1,13 +1,13 @@
 {
-  "versionCode": 70,
-  "versionName": "8.5",
-  "apk": "shift-alarm-8.5.apk",
-  "sha256": "7a163aba1bd91e92851c5f4fc856ff4f6b6ff677690ae7e0c94e17a677a85899",
-  "note": "8.5：首安云自动排查部分批次失败时也会自动接力重试（最多3次），不再丢失失败批次。",
+  "versionCode": 71,
+  "versionName": "8.6",
+  "apk": "shift-alarm-8.6.apk",
+  "sha256": "0985cdba846ecb818a08a60c7a19b1b28ce7841606eb53d588a82f83a47d246e",
+  "note": "8.6：排班日历改为带班次名的月历（无农历，今天高亮，可回到今天）；响铃背景支持 MP4 视频（静音循环铺满），不引库、APK 体积不变。",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-8.5.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.5.apk",
-    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.5.apk",
-    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.5.apk"
+    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-8.6.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.6.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.6.apk",
+    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-8.6.apk"
   ]
 }
