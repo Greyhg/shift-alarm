@@ -1,13 +1,13 @@
 {
-  "versionCode": 75,
-  "versionName": "9.0",
-  "apk": "shift-alarm-9.0.apk",
-  "sha256": "a7c27f51824ec930b4fbe521c9a9f6f4364f6f9cd0475ad5436a629e3814d9e1",
-  "note": "9.0：简化按周期日设置——选一天直接编辑，弹窗顶部一键切换「提前一天/当天」，只影响这一天，底部可恢复跟随班次。",
+  "versionCode": 76,
+  "versionName": "9.1",
+  "apk": "shift-alarm-9.1.apk",
+  "sha256": "d5aadd02a1165d1ef3b3e684997c25f42ac42967edf66c8a71724267c331fb2b",
+  "note": "9.1：去掉冗余的按周期日单独设置；改为在提前一天的班次卡片里一行「最后一天 提前一天/当天」开关，专治夜班第4天当天提醒。",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-9.0.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-9.0.apk",
-    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-9.0.apk",
-    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-9.0.apk"
+    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-9.1.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-9.1.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-9.1.apk",
+    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-9.1.apk"
   ]
 }
