@@ -1,13 +1,13 @@
 {
-  "versionCode": 84,
-  "versionName": "9.9",
-  "apk": "shift-alarm-9.9.apk",
-  "sha256": "b9114f16b3842e35278a2ceb6cf93a672f46a1721b1463fa16e35b5f223e5861",
-  "note": "9.9：最后一天额外闹铃从班次卡片分出，单独一张「额外闹铃」卡片（按班次·第N天/仅当天分组），班次卡片保持干净。",
+  "versionCode": 89,
+  "versionName": "10.4",
+  "apk": "shift-alarm-10.4.apk",
+  "sha256": "f5c1ca203be31bfff4e4c25170e35e4635dbfe3de9ad345c0f57ed38985e6172",
+  "note": "10.4：补漏闹钟（提前一天班次最后一天当天响）；修复电源键熄屏又亮/静音；电源键停止也记入响铃记录；省电与更新检查优化。",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-9.9.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-9.9.apk",
-    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-9.9.apk",
-    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-9.9.apk"
+    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-10.4.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-10.4.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-10.4.apk",
+    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-10.4.apk"
   ]
 }
