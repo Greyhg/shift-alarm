@@ -1,13 +1,13 @@
 {
-  "versionCode": 96,
-  "versionName": "11.1",
-  "apk": "shift-alarm-11.1.apk",
-  "sha256": "825ae5d1d8eabec95d1f9069c037702b86cbc9352e7e5554baab26daa6344dc3",
-  "note": "11.1：排班日历增加节日与节气（2020-2050 离线数据）；格子第二行显示节日或班次，节日加重显示。",
+  "versionCode": 107,
+  "versionName": "12.2",
+  "apk": "shift-alarm-12.2.apk",
+  "sha256": "04a2eb88a87f4f814b98a5f88d4c08f9b82ce8a502b670acdec1e1304923e3bb",
+  "note": "12.2：新增照片皮肤（自定义背景：中性玻璃卡片/导航/标题条、玻璃深浅可选跟随系统/浅色/深色、卡片最低65%不透明）；修复标题条粘卡片；标题条间距。",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-11.1.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-11.1.apk",
-    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-11.1.apk",
-    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-11.1.apk"
+    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-12.2.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-12.2.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-12.2.apk",
+    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-12.2.apk"
   ]
 }
