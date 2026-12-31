@@ -1,13 +1,13 @@
 {
-  "versionCode": 107,
-  "versionName": "12.2",
-  "apk": "shift-alarm-12.2.apk",
-  "sha256": "04a2eb88a87f4f814b98a5f88d4c08f9b82ce8a502b670acdec1e1304923e3bb",
-  "note": "12.2：新增照片皮肤（自定义背景：中性玻璃卡片/导航/标题条、玻璃深浅可选跟随系统/浅色/深色、卡片最低65%不透明）；修复标题条粘卡片；标题条间距。",
+  "versionCode": 108,
+  "versionName": "12.3",
+  "apk": "shift-alarm-12.3.apk",
+  "sha256": "7121f76b88e91f48ebe15528702a00d54c1cc7e70e3b61d5dc4f28b60a3a081a",
+  "note": "12.3：新增强制更新能力（update.json 的 minVersionCode 字段，低于它的版本必须更新；断网/重开也保留强制清单）；其它不变。",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-12.2.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-12.2.apk",
-    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-12.2.apk",
-    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-12.2.apk"
+    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/shift-alarm-12.3.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-12.3.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-12.3.apk",
+    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/shift-alarm-12.3.apk"
   ]
 }
