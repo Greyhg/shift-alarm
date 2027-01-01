@@ -2,7 +2,7 @@
   "versionCode": 6,
   "versionName": "1.2.3",
   "apk": "ezhantong-1.2.3.apk",
-  "sha256": "03fcbbaf6e33261db8e1bf0d8182e1e5f02a68d72f47070cec567fa0e45951c2",
+  "sha256": "70fb4e43e2e24d413993c63e5ed69f83e997bf414b97789a0a9963a7fd615368",
   "note": "修复脚本运行问题并加入强制热更新与诊断日志",
   "minVersionCode": 6,
   "force": true,
