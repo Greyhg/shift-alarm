@@ -1,0 +1,15 @@
+{
+  "versionCode": 6,
+  "versionName": "1.2.3",
+  "apk": "ezhantong-1.2.3.apk",
+  "sha256": "03fcbbaf6e33261db8e1bf0d8182e1e5f02a68d72f47070cec567fa0e45951c2",
+  "note": "修复脚本运行问题并加入强制热更新与诊断日志",
+  "minVersionCode": 6,
+  "force": true,
+  "urls": [
+    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/ezhantong-1.2.3.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.3.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.3.apk",
+    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.3.apk"
+  ]
+}
