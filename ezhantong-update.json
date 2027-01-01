@@ -1,15 +1,15 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2.9",
-  "apk": "ezhantong-1.2.9.apk",
-  "sha256": "e987d4e58b98e0d60e1f76c00b76210fbcc2adef2e83530aee66bf467de49c48",
-  "note": "新增智慧答题（无障碍）：悬浮窗自动作答；仅此工具使用无障碍权限；更新检查支持多镜像",
-  "minVersionCode": 12,
+  "versionCode": 13,
+  "versionName": "1.2.10",
+  "apk": "ezhantong-1.2.10.apk",
+  "sha256": "69ae3553cd8c40b80e99495602be452ae99180e78b113c3d39e74b42591329b9",
+  "note": "修复智慧答题（无障碍）点击开始后等待约20秒才提示未在答题页的问题",
+  "minVersionCode": 13,
   "force": true,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.9.apk",
-    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.9.apk",
-    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/ezhantong-1.2.9.apk",
-    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.9.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.10.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.10.apk",
+    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/ezhantong-1.2.10.apk",
+    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.10.apk"
   ]
 }
