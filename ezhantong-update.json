@@ -1,15 +1,15 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.4",
-  "apk": "ezhantong-1.2.4.apk",
-  "sha256": "12bdc8e588898fec453dc99e376101f693d0f9cffd274792e25baffe812d0037",
-  "note": "修复 e学堂/人员查询 登录后返回主页（WebView 回调异常）",
-  "minVersionCode": 7,
+  "versionCode": 8,
+  "versionName": "1.2.5",
+  "apk": "ezhantong-1.2.5.apk",
+  "sha256": "a7dfe7573697d45aaf519a370526588b21fbb6f231d08cc2915b02d24a55b97b",
+  "note": "e学堂 支持记住密码",
+  "minVersionCode": 8,
   "force": true,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.4.apk",
-    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.4.apk",
-    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/ezhantong-1.2.4.apk",
-    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.4.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.5.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.5.apk",
+    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/ezhantong-1.2.5.apk",
+    "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.5.apk"
   ]
 }
