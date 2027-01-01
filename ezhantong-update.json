@@ -2,7 +2,7 @@
   "versionCode": 10,
   "versionName": "1.2.7",
   "apk": "ezhantong-1.2.7.apk",
-  "sha256": "9ecb8d27bc314974f778dce33da522490915b4e693a3f7ad600a31ece8823437",
+  "sha256": "c37c146366ed8d9bd3d1bdfcbf87cd5378948f4ca280462c69b4cc0d09f51ffc",
   "note": "新增智慧答题（无障碍）：悬浮窗自动作答；仅此工具使用无障碍权限",
   "minVersionCode": 10,
   "force": true,
