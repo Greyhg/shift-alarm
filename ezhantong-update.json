@@ -7,9 +7,9 @@
   "minVersionCode": 7,
   "force": true,
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/ezhantong-1.2.4.apk",
     "https://gh-proxy.com/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.4.apk",
     "https://ghfast.top/https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.4.apk",
+    "https://cdn.jsdelivr.net/gh/Greyhg/shift-alarm@main/ezhantong-1.2.4.apk",
     "https://raw.githubusercontent.com/Greyhg/shift-alarm/main/ezhantong-1.2.4.apk"
   ]
 }
